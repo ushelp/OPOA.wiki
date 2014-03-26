@@ -4,4 +4,4 @@ Welcome to the EasyOPOA Framework wiki!
 
 * ### [API](https://github.com/ushelp/OPOA/wiki/EasyOPOA-Framework-API)
 
-* ### [Compare OPOA system building and BackboneJS when EasyOPOA](https://github.com/ushelp/OPOA/wiki/EasyOPOA-and-BackboneJS-comparison)
+* ### [EasyOPOA and BackboneJS comparison when the OPOA system building](https://github.com/ushelp/OPOA/wiki/EasyOPOA-and-BackboneJS-comparison)
